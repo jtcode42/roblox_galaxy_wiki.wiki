@@ -1,4 +1,10 @@
 # Gameplay
 
 
-Here you will learn the basic elements of the game
+Here you will learn the basic elements of the game, from mining to trading to fighting
+
+## Mining
+This is the easiest way to get money, but the least entertaining and the most dangerous. Using a ship from the miner class, you go to an asteroid and(surprise!) mine it! However, miners are among the slowest and weakest ships in game(Dreadnoughts are even slower, but can fight and have good defenses). When mining, keep an eye on your map and know who your enemies are.
+
+## Trading
+This is a more entertaining way of getting money, but no less dangerous. You take a ship with a large cargo hold(freighter class) and go around to other bases buying stuff. Now, you can either dump it in your warehouse or sell it where it is more valuable. Freighter 
