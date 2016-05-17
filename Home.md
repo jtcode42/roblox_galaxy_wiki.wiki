@@ -1,4 +1,4 @@
-## Welcome to the Galaxy wiki!  
+# Welcome to the Galaxy wiki!  
 Note: This is not an official wiki(it's a fan one), but is useful in ways
 
 
