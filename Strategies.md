@@ -15,3 +15,4 @@ Those players that have strategies usually get the upper hand in battle. To make
 + Know you're enemies ship. Know where the best places are to shoot without much counterattack.
 + If you are one of the faster ships, when fighting, turn down your throttle a little so you can land a better hit.
 + Have a healthy mix of small, medium, and large turrets. This is why dreads have more trouble with small ships.
++ The Stormbringer has no turrets on the underbelly. Try flying under there with a Gideon to see how it goes.
